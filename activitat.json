@@ -43,9 +43,9 @@
       },
       {
         "numero": 6,
-        "titol": "El fitxer de la versió 17",
+        "titol": "El fitxer de la versió 16",
         "contingut":"",
-        "code": "if [ -f /etc/postgresql/17/main/postgresql.conf ]; then echo \"Error: El fitxer postgresql.conf NO existeix.\" >&2 ;  exit 1; fi;",
+        "code": "if [ ! -f /etc/postgresql/16/main/postgresql.conf ]; then echo \"Error: El fitxer postgresql.conf NO existeix.\" >&2 ;  exit 1; fi;",
         "annexos": [
           "document3.pdf"
         ]
