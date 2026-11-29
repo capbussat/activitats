@@ -52,7 +52,7 @@
       },
       {
         "numero": 7,
-        "titol": "Comprova l'usuari isard",
+        "titol": "Comprova si existeix l'usuari isard",
         "contingut":"",
         "code": "if  ! sudo -u isard psql -d postgres -c \"SELECT 1;\" ; then echo \"Error: l'usuari isard no existeix.\" > /dev/null 2>&1; exit 1; fi ",
         "annexos": [
