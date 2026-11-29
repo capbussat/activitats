@@ -1,6 +1,6 @@
 {
   "activitat": {
-    "titol": "Comprovació de la xarxa",
+    "titol": "Comprovació de l'activitat de configuracio PostgreSQL",
     "data": "2026-11-26",
     "modul": "Nom del mòdul",
     "autor": "Nom de l'autor",
@@ -37,6 +37,15 @@
         "titol": "Funciona el client i llegeixo la versió de PostgreSQL",
         "contingut":"",
         "code": "if ! sudo -u postgres psql -c \"SELECT version();\"; then echo \"Error: El servei PostgreSQL no està en execució.\" >&2 ;  exit 1; fi;",
+        "annexos": [
+          "document3.pdf"
+        ]
+      },
+      {
+        "numero": 6,
+        "titol": "El fitxer de la versió 17",
+        "contingut":"",
+        "code": "if [ -f /etc/postgresql/17/main/postgresql.conf ]; then echo \"Error: El fitxer postgresql.conf NO existeix.\" >&2 ;  exit 1; fi;",
         "annexos": [
           "document3.pdf"
         ]
