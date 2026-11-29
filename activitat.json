@@ -1,0 +1,46 @@
+{
+  "activitat": {
+    "titol": "Comprovació de la xarxa",
+    "data": "2026-11-26",
+    "modul": "Nom del mòdul",
+    "autor": "Nom de l'autor",
+    "preguntes": [
+      {
+        "numero": 2,
+        "titol": "Tinc connexió amb el client?",
+        "contingut": "Tinc connexió amb 1.2.3.4/24?.",
+        "code": "ping -c 4 -w 4 1.2.3.4;",
+        "annexos": [
+          "document3.pdf"
+        ]
+      },
+      {
+        "numero": 3,
+        "titol": "Està instal·lat psql?",
+        "contingut": "",
+        "code": "if ! command -v psql >/dev/null 2>&1; then echo 'Error: psql no està instal·lat.' >&2; exit 1 ; fi",
+        "annexos": [
+          "document3.pdf"
+        ]
+      },
+      {
+        "numero": 4,
+        "titol": "Està engegat el servei postgresql?",
+        "contingut": "",
+        "code": "if ! systemctl is-active --quiet postgresql; then echo 'Error: El servei PostgreSQL no està en execució.' >&2 ;  exit 1; fi",
+        "annexos": [
+          "document3.pdf"
+        ]
+      },
+      {
+        "numero": 5,
+        "titol": "Funciona el client i llegeixo la versió de PostgreSQL",
+        "contingut":"",
+        "code": "if ! sudo -u postgres psql -c \"SELECT version();\"; then echo \"Error: El servei PostgreSQL no està en execució.\" >&2 ;  exit 1; fi;",
+        "annexos": [
+          "document3.pdf"
+        ]
+      }
+    ]
+  }
+}
