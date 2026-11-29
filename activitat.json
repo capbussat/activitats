@@ -63,12 +63,11 @@
         "numero": 8,
         "titol": "Comprova la configuració listen_addresses",
         "contingut":"",
-        "code": " if  sudo -u isard psql -d postgres -c \"SHOW listen_addresses;\" | grep localhost ; then echo \"Error no s'ha configutat listen_address\"; fi
- > /dev/null 2>&1; exit 1; fi ",
+        "code": " if  sudo -u isard psql -d postgres -c \"SHOW listen_addresses;\" | grep localhost ; then echo \"Error no s'ha configutat listen_address\"; exit 1; fi ",
         "annexos": [
-          "document3.pdf\
+          "document3.pdf"
         ]
-      }\
+      }
     ]
   }
 }
