@@ -67,6 +67,15 @@
         "annexos": [
           "document3.pdf"
         ]
+      },
+      {
+        "numero": 9,
+        "titol": "Comprova la configuració del port",
+        "contingut":"",
+        "code": " if  sudo -u isard psql -d postgres -c \"SHOW port;\" | grep -q \"5432\" ; then echo \"Error no s'ha canviat el port\"; exit 1; fi ",
+        "annexos": [
+          "document3.pdf"
+        ]
       }
     ]
   }
