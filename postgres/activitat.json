@@ -2,8 +2,9 @@
   "activitat": {
     "titol": "Comprovació de l'activitat de configuracio PostgreSQL",
     "data": "2026-11-26",
-    "modul": "Nom del mòdul",
-    "autor": "Nom de l'autor",
+    "modul": "0377 Gestió de base de dades",
+    "resultat_aprenentatge":"RA2",
+    "autor": "I. Tort",
     "preguntes": [
       {
         "numero": 2,
