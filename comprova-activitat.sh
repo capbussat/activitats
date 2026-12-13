@@ -48,11 +48,6 @@ for ((i=0; i<N; i++)); do
 
   {
     echo "## $NUM. $TIT"
-    echo
-    echo '```'
-    echo "$RES"
-    echo '```'
-    echo
     echo "Resultat: $([ "$RC" -eq 0 ] && echo OK || echo KO) (codi de sortida: $RC)"
     echo
   } >> "$OUT"
