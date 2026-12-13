@@ -24,6 +24,8 @@ N=$(jq '.activitat.preguntes | length' "$JSON")
   echo
   echo "Data: $(jq -r '.activitat.data' "$JSON")  "
   echo "Mòdul: $(jq -r '.activitat.modul' "$JSON")  "
+  echo "Resultat Aprenentatge: $(jq -r '.activitat.resultat_aprenentatge' "$JSON")  "
+  
   echo "Autor: $(jq -r '.activitat.autor' "$JSON")"
   echo
 } > "$OUT"
