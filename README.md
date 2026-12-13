@@ -5,6 +5,9 @@ Baixa amb git clone https://github.com/cabpussat/activitats
 
 cd activitats
 
-sudo chmod +x comprova-activitat.sh
+chmod +x comprova-activitat.sh
 
-Executa amb ./comprova-activitat.sh postgres/activitat.json 
+Executa:
+
+sudo ./comprova-activitat.sh postgres/activitat.json 
+
